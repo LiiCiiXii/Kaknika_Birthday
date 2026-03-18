@@ -1,35 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Happy Birthday Sister 🎂</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday P'oun Srey 🎂</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Intro Screen -->
-    <div id="intro">
-        <h1>🎉 Happy Birthday P'oun Srey 🎉</h1>
-        <button onclick="startShow()">Click to Start ❤️</button>
+<!-- 🎉 Intro -->
+<div id="intro">
+    <h1>🎉 Happy Birthday P'oun Srey 🎉</h1>
+    <button onclick="showGift()">Click to Start ❤️</button>
+</div>
+
+<!-- 🎁 Popup (hidden initially) -->
+<div id="giftPopup" class="popup">
+    <div class="popup-content">
+        <h2>🎉 Surprise 🎉</h2>
+        <p>
+            Happy Birthday ❤️ <br>
+            Wish you all the best 💖 <br>
+            Mean luy jay jren jren 🎂✨
+        </p>
+        <img src="img/photo5.jpg" alt="gift">
+        <button class="continue-btn" onclick="startShow()">Continue ❤️</button>
     </div>
+</div>
 
-    <!-- Main Content -->
-    <div id="main" class="hidden">
-
+<!-- 🎂 Main slideshow -->
+<div id="main" class="hidden">
+    <div class="container">
         <h2 class="message" id="typing"></h2>
-
-        <!-- Slideshow -->
         <div class="slideshow">
-            <img id="slide" src="/img/photo1.jpg">
+            <img id="slide" src="img/photo1.jpg">
         </div>
-
     </div>
+</div>
 
-    <!-- Music -->
-    <audio id="bgMusic" loop>
-        <source src="/music/birthday_remix.mp3" type="audio/mpeg">
-    </audio>
+<!-- 🎵 Music -->
+<audio id="bgMusic" loop>
+    <source src="music/birthday_remix.mp3" type="audio/mpeg">
+</audio>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
